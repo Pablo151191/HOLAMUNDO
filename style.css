@@ -1,0 +1,61 @@
+body {
+	display: grid;
+	min-height: 100vh;
+	margin: 0;
+	place-items: center;
+	background: #f4f1ea;
+	color: #171717;
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+	margin: 0;
+	padding: 1rem;
+	text-align: center;
+	font-size: clamp(2rem, 7vw, 5rem);
+	line-height: 1.15;
+}
+
+h1 span {
+	display: inline-block;
+	animation: onda 1.8s ease-in-out infinite;
+	animation-delay: calc(var(--indice) * 0.08s);
+}
+
+h1 span:nth-child(1) { --indice: 0; }
+h1 span:nth-child(2) { --indice: 1; }
+h1 span:nth-child(3) { --indice: 2; }
+h1 span:nth-child(4) { --indice: 3; }
+h1 span:nth-child(5) { --indice: 4; }
+h1 span:nth-child(6) { --indice: 5; }
+h1 span:nth-child(7) { --indice: 6; }
+h1 span:nth-child(8) { --indice: 7; }
+h1 span:nth-child(9) { --indice: 8; }
+h1 span:nth-child(10) { --indice: 9; }
+h1 span:nth-child(11) { --indice: 10; }
+h1 span:nth-child(12) { --indice: 11; }
+h1 span:nth-child(13) { --indice: 12; }
+h1 span:nth-child(14) { --indice: 13; }
+h1 span:nth-child(15) { --indice: 14; }
+h1 span:nth-child(16) { --indice: 15; }
+h1 span:nth-child(17) { --indice: 16; }
+h1 span:nth-child(18) { --indice: 17; }
+h1 span:nth-child(19) { --indice: 18; }
+h1 span:nth-child(20) { --indice: 19; }
+h1 span:nth-child(21) { --indice: 20; }
+h1 span:nth-child(22) { --indice: 21; }
+
+@keyframes onda {
+	0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-0.45em);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	h1 span {
+		animation: none;
+	}
+}
